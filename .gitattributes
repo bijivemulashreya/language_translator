@@ -1,0 +1,2 @@
+*.dart linguist-language=Dart
+Add .gitattributes to fix language detection
